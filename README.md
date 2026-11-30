@@ -5,7 +5,7 @@ Unduh ISO sistem operasi langsung ke flashdisk **Ventoy** lewat **WiFi**/LAN —
 Daftar OS ada di **[`zwartos-oslist.txt`](zwartos-oslist.txt)** dan ditarik otomatis oleh ISO ZWARTOS tiap online.
 
 <!-- STATUS:START -->
-**Diperiksa robot:** 2026-11-23 12:26 UTC — ✅ Aktif: **115** · ⚠️ Diragukan: **7** · ❌ Rusak: **2** · Total: **124**
+**Diperiksa robot:** 2026-11-30 13:31 UTC — ✅ Aktif: **113** · ⚠️ Diragukan: **9** · ❌ Rusak: **2** · Total: **124**
 <!-- STATUS:END -->
 
 ## Cara pakai
@@ -81,7 +81,7 @@ Legenda: ✅ aktif · ⚠️ diragukan (mungkin blokir bot/CI; biasanya tetap bi
 | Manjaro | GNOME (~4.0GB) | ✅ | link |
 | Manjaro | Xfce (~3.7GB) | ✅ | link |
 | Pop!_OS | 22.04 LTS (~2.8GB) | ✅ | link |
-| Zorin OS | Core 17 (~3.5GB) | ✅ | auto |
+| Zorin OS | Core 17 (~3.5GB) | ⚠️ | auto |
 | elementary OS | 8 (~3.0GB) | ⚠️ | link |
 | Garuda | Dragonized (~3.3GB) | ✅ | link |
 | Garuda | GNOME (~3.2GB) | ✅ | link |
@@ -161,7 +161,7 @@ Legenda: ✅ aktif · ⚠️ diragukan (mungkin blokir bot/CI; biasanya tetap bi
 | Kali Linux | netinst (~600MB) | ✅ | auto |
 | BlackArch | netinstall (~800MB) | ✅ | auto |
 | Tails | ISO terbaru (~1.7GB) | ❌ | link |
-| Qubes OS | 4.2 (~6.5GB) | ✅ | auto |
+| Qubes OS | 4.2 (~6.5GB) | ⚠️ | auto |
 
 ### UTILITAS / RESCUE
 
