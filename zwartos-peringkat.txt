@@ -30,8 +30,8 @@ Rating terbanyak	27	lite	Lite	7.97
 Rating terbanyak	28	biglinux	BigLinux	9.06
 Rating terbanyak	29	mageia	Mageia	8.51
 Rating terbanyak	30	pclinuxos	PCLinuxOS	8.18
-Rating terbanyak	31	sparky	SparkyLinux	8.26
-Rating terbanyak	32	nixos	NixOS	8.97
+Rating terbanyak	31	nixos	NixOS	8.98
+Rating terbanyak	32	sparky	SparkyLinux	8.26
 Rating terbanyak	33	arco	ArcoLinux	8.38
 Rating terbanyak	34	peppermint	Peppermint	7.57
 Rating terbanyak	35	gentoo	Gentoo	8.82
@@ -126,12 +126,12 @@ Rating terbanyak	123	nutyx	NuTyX	7.06
 Rating terbanyak	124	netbsd	NetBSD	7.53
 Rating terbanyak	125	ipfire	IPFire	9.29
 Rating terbanyak	126	obarun	Obarun	8.69
-Rating terbanyak	127	ideal	iDeal	6.5
-Rating terbanyak	128	extix	ExTiX	3.88
-Rating terbanyak	129	archlabs	ArchLabs	8.94
-Rating terbanyak	130	rescuezilla	Rescuezilla	6.8
-Rating terbanyak	131	reactos	ReactOS	5.73
-Rating terbanyak	132	nekovoid	Neko-Void	8.87
+Rating terbanyak	127	nekovoid	Neko-Void	8.94
+Rating terbanyak	128	ideal	iDeal	6.5
+Rating terbanyak	129	extix	ExTiX	3.88
+Rating terbanyak	130	archlabs	ArchLabs	8.94
+Rating terbanyak	131	rescuezilla	Rescuezilla	6.8
+Rating terbanyak	132	reactos	ReactOS	5.73
 Rating terbanyak	133	kdelinux	KDE Linux	8.87
 Rating terbanyak	134	kanotix	KANOTIX	9
 Rating terbanyak	135	xero	XeroLinux	8.79
@@ -510,8 +510,8 @@ Rating rata-rata	4	truenas	TrueNAS	9.11
 Rating rata-rata	5	slackware	Slackware Linux	9.1
 Rating rata-rata	6	biglinux	BigLinux	9.06
 Rating rata-rata	7	debian	Debian	9.01
-Rating rata-rata	8	devuan	Devuan GNU+Linux	8.97
-Rating rata-rata	9	nixos	NixOS	8.97
+Rating rata-rata	8	nixos	NixOS	8.98
+Rating rata-rata	9	devuan	Devuan GNU+Linux	8.97
 Rating rata-rata	10	mint	Linux Mint	8.88
 Rating rata-rata	11	q4os	Q4OS	8.76
 Rating rata-rata	12	zorin	Zorin OS	8.62
@@ -537,703 +537,703 @@ Rating rata-rata	31	solus	Solus	7.81
 Rating rata-rata	32	ubuntu	Ubuntu	7.8
 Rating rata-rata	33	peppermint	Peppermint OS	7.57
 Rating rata-rata	34	elementary	elementary OS	5.18
-Terpopuler 7 hari	1	cachyos	CachyOS	3116
-Terpopuler 7 hari	2	mint	Mint	2502
-Terpopuler 7 hari	3	kaos	KaOS	2063
-Terpopuler 7 hari	4	popos	Pop!_OS	1699
-Terpopuler 7 hari	5	mx	MX Linux	1246
-Terpopuler 7 hari	6	debian	Debian	1205
-Terpopuler 7 hari	7	fedora	Fedora	1104
-Terpopuler 7 hari	8	omarchy	Omarchy	1074
-Terpopuler 7 hari	9	peppermint	Peppermint	1044
-Terpopuler 7 hari	10	manjaro	Manjaro	926
-Terpopuler 7 hari	11	anduin	AnduinOS	913
-Terpopuler 7 hari	12	arch	Arch	819
-Terpopuler 7 hari	13	zorin	Zorin	734
-Terpopuler 7 hari	14	ubuntu	Ubuntu	688
-Terpopuler 7 hari	15	lilidog	Lilidog	679
-Terpopuler 7 hari	16	q4os	Q4OS	656
-Terpopuler 7 hari	17	bazzite	Bazzite	642
-Terpopuler 7 hari	18	nixos	NixOS	614
-Terpopuler 7 hari	19	pikaos	PikaOS	524
-Terpopuler 7 hari	20	endeavour	EndeavourOS	521
-Terpopuler 7 hari	21	matrixos	matrixOS	503
-Terpopuler 7 hari	22	opensuse	openSUSE	478
-Terpopuler 7 hari	23	alma	AlmaLinux	474
-Terpopuler 7 hari	24	pearos	pearOS	466
-Terpopuler 7 hari	25	proxmox	Proxmox	464
-Terpopuler 7 hari	26	sloth	Sloth	448
-Terpopuler 7 hari	27	zimaos	ZimaOS	446
-Terpopuler 7 hari	28	clonezilla	Clonezilla	439
-Terpopuler 7 hari	29	omegalinux	OmegaLinux	417
-Terpopuler 7 hari	30	axos	AxOS	412
-Terpopuler 7 hari	31	maze	Maze	409
-Terpopuler 7 hari	32	rocky	Rocky	393
-Terpopuler 7 hari	33	stormos	StormOS	379
-Terpopuler 7 hari	34	backbox	BackBox	373
-Terpopuler 7 hari	35	nebula	Nebula	362
-Terpopuler 7 hari	36	void	Void	356
-Terpopuler 7 hari	37	biglinux	BigLinux	341
-Terpopuler 7 hari	38	artix	Artix	336
-Terpopuler 7 hari	39	freebsd	FreeBSD	330
-Terpopuler 7 hari	40	redhat	Red Hat	329
-Terpopuler 7 hari	41	parrot	Parrot	316
-Terpopuler 7 hari	42	wmlive	WM Live	315
-Terpopuler 7 hari	43	antix	antiX	315
-Terpopuler 7 hari	44	deepin	deepin	309
-Terpopuler 7 hari	45	milis	Milis	304
-Terpopuler 7 hari	46	flora	Flora	303
-Terpopuler 7 hari	47	quarkos	Quarkos	303
-Terpopuler 7 hari	48	volnos	VolnOS	294
-Terpopuler 7 hari	49	kiro	Kiro	292
-Terpopuler 7 hari	50	quirinux	Quirinux	290
-Terpopuler 7 hari	51	chromeos	ChromeOS	287
-Terpopuler 7 hari	52	proton	Proton	285
-Terpopuler 7 hari	53	fuss	FUSS	277
-Terpopuler 7 hari	54	lajtlinux	LajtLinux	271
-Terpopuler 7 hari	55	voyager	Voyager	265
-Terpopuler 7 hari	56	bros	Br OS	263
-Terpopuler 7 hari	57	elementary	elementary	259
-Terpopuler 7 hari	58	ph4ntxm	PH4NTXM	258
-Terpopuler 7 hari	59	tuxedo	TUXEDO	258
-Terpopuler 7 hari	60	nobara	Nobara	256
-Terpopuler 7 hari	61	kubuntu	Kubuntu	255
-Terpopuler 7 hari	62	nagisinnra	NagisinnraLinux	250
-Terpopuler 7 hari	63	pclinuxos	PCLinuxOS	248
-Terpopuler 7 hari	64	relianoid	RELIANOID	246
-Terpopuler 7 hari	65	fydeos	FydeOS	243
-Terpopuler 7 hari	66	veldmuis	Veldmuis	236
-Terpopuler 7 hari	67	univention	Univention	235
-Terpopuler 7 hari	68	winux	Winux	231
-Terpopuler 7 hari	69	tails	Tails	224
-Terpopuler 7 hari	70	lubuntu	Lubuntu	223
-Terpopuler 7 hari	71	tromjaro	TROMjaro	223
-Terpopuler 7 hari	72	alpine	Alpine	222
-Terpopuler 7 hari	73	kali	Kali	216
-Terpopuler 7 hari	74	rakuos	RakuOS	215
-Terpopuler 7 hari	75	sparky	SparkyLinux	209
-Terpopuler 7 hari	76	kdelinux	KDE Linux	207
-Terpopuler 7 hari	77	circle	Circle	204
-Terpopuler 7 hari	78	puppy	Puppy	201
-Terpopuler 7 hari	79	lite	Lite	199
-Terpopuler 7 hari	80	openkylin	openKylin	196
-Terpopuler 7 hari	81	mageia	Mageia	192
-Terpopuler 7 hari	82	linkat	Linkat	191
-Terpopuler 7 hari	83	devuan	Devuan	189
-Terpopuler 7 hari	84	talos	Talos	188
-Terpopuler 7 hari	85	minios	MiniOS	187
-Terpopuler 7 hari	86	slackware	Slackware	187
-Terpopuler 7 hari	87	aerynos	aerynOS	186
-Terpopuler 7 hari	88	nakedeb	nakeDeb	186
-Terpopuler 7 hari	89	magos	MagOS	181
-Terpopuler 7 hari	90	garuda	Garuda	179
-Terpopuler 7 hari	91	gentoo	Gentoo	175
-Terpopuler 7 hari	92	superlite	Super Lite	173
-Terpopuler 7 hari	93	gnomeos	GNOME OS	170
-Terpopuler 7 hari	94	soplos	Soplos	170
-Terpopuler 7 hari	95	hackeros	HackerOS	169
-Terpopuler 7 hari	96	solus	Solus	169
-Terpopuler 7 hari	97	steamos	SteamOS	168
-Terpopuler 7 hari	98	devario	Devario	166
-Terpopuler 7 hari	99	kumaos	kumaOS	166
-Terpopuler 7 hari	100	pantherx	PantherX	165
-Terpopuler 30 hari	1	cachyos	CachyOS	2610
-Terpopuler 30 hari	2	mint	Mint	1989
-Terpopuler 30 hari	3	fedora	Fedora	1431
-Terpopuler 30 hari	4	mx	MX Linux	1349
-Terpopuler 30 hari	5	omarchy	Omarchy	1149
-Terpopuler 30 hari	6	debian	Debian	1097
-Terpopuler 30 hari	7	popos	Pop!_OS	1012
-Terpopuler 30 hari	8	anduin	AnduinOS	823
-Terpopuler 30 hari	9	bazzite	Bazzite	816
-Terpopuler 30 hari	10	zorin	Zorin	776
-Terpopuler 30 hari	11	ubuntu	Ubuntu	719
-Terpopuler 30 hari	12	manjaro	Manjaro	651
-Terpopuler 30 hari	13	opensuse	openSUSE	650
-Terpopuler 30 hari	14	arch	Arch	643
-Terpopuler 30 hari	15	kaos	KaOS	596
-Terpopuler 30 hari	16	endeavour	EndeavourOS	583
-Terpopuler 30 hari	17	artix	Artix	568
-Terpopuler 30 hari	18	alma	AlmaLinux	554
-Terpopuler 30 hari	19	slax	Slax	508
-Terpopuler 30 hari	20	rocky	Rocky	497
-Terpopuler 30 hari	21	pearos	pearOS	489
-Terpopuler 30 hari	22	redhat	Red Hat	445
-Terpopuler 30 hari	23	pikaos	PikaOS	416
-Terpopuler 30 hari	24	q4os	Q4OS	410
-Terpopuler 30 hari	25	xxri	XXRI	409
-Terpopuler 30 hari	26	nixos	NixOS	400
-Terpopuler 30 hari	27	antix	antiX	400
-Terpopuler 30 hari	28	openkylin	openKylin	393
-Terpopuler 30 hari	29	peppermint	Peppermint	390
-Terpopuler 30 hari	30	lite	Lite	378
-Terpopuler 30 hari	31	deepin	deepin	373
-Terpopuler 30 hari	32	rakuos	RakuOS	361
-Terpopuler 30 hari	33	biglinux	BigLinux	360
-Terpopuler 30 hari	34	openindiana	OpenIndiana	352
-Terpopuler 30 hari	35	aerynos	aerynOS	352
-Terpopuler 30 hari	36	void	Void	342
-Terpopuler 30 hari	37	freebsd	FreeBSD	335
-Terpopuler 30 hari	38	backbox	BackBox	330
-Terpopuler 30 hari	39	pclinuxos	PCLinuxOS	323
-Terpopuler 30 hari	40	lcos	LCOS	322
-Terpopuler 30 hari	41	capivaraos	CapivaraOS	314
-Terpopuler 30 hari	42	alpine	Alpine	313
-Terpopuler 30 hari	43	nobara	Nobara	296
-Terpopuler 30 hari	44	tuxedo	TUXEDO	294
-Terpopuler 30 hari	45	chromeos	ChromeOS	285
-Terpopuler 30 hari	46	zimaos	ZimaOS	280
-Terpopuler 30 hari	47	nebios	NebiOS	276
-Terpopuler 30 hari	48	kubuntu	Kubuntu	274
-Terpopuler 30 hari	49	hackeros	HackerOS	262
-Terpopuler 30 hari	50	lubuntu	Lubuntu	256
-Terpopuler 30 hari	51	kali	Kali	253
-Terpopuler 30 hari	52	puppy	Puppy	251
-Terpopuler 30 hari	53	elementary	elementary	251
-Terpopuler 30 hari	54	lilidog	Lilidog	250
-Terpopuler 30 hari	55	winux	Winux	247
-Terpopuler 30 hari	56	kdelinux	KDE Linux	245
-Terpopuler 30 hari	57	tails	Tails	243
-Terpopuler 30 hari	58	fydeos	FydeOS	242
-Terpopuler 30 hari	59	avlinux	AV Linux	238
+Terpopuler 7 hari	1	mint	Mint	2701
+Terpopuler 7 hari	2	cachyos	CachyOS	2500
+Terpopuler 7 hari	3	popos	Pop!_OS	1800
+Terpopuler 7 hari	4	mx	MX Linux	1265
+Terpopuler 7 hari	5	omarchy	Omarchy	1216
+Terpopuler 7 hari	6	peppermint	Peppermint	1148
+Terpopuler 7 hari	7	debian	Debian	1089
+Terpopuler 7 hari	8	fedora	Fedora	1064
+Terpopuler 7 hari	9	arch	Arch	977
+Terpopuler 7 hari	10	anduin	AnduinOS	786
+Terpopuler 7 hari	11	lilidog	Lilidog	784
+Terpopuler 7 hari	12	zorin	Zorin	736
+Terpopuler 7 hari	13	nixos	NixOS	704
+Terpopuler 7 hari	14	ubuntu	Ubuntu	694
+Terpopuler 7 hari	15	manjaro	Manjaro	681
+Terpopuler 7 hari	16	bazzite	Bazzite	607
+Terpopuler 7 hari	17	planetatecno	Planeta Tecno	607
+Terpopuler 7 hari	18	proxmox	Proxmox	535
+Terpopuler 7 hari	19	pikaos	PikaOS	529
+Terpopuler 7 hari	20	endeavour	EndeavourOS	519
+Terpopuler 7 hari	21	pearos	pearOS	490
+Terpopuler 7 hari	22	clonezilla	Clonezilla	485
+Terpopuler 7 hari	23	kaos	KaOS	480
+Terpopuler 7 hari	24	opensuse	openSUSE	479
+Terpopuler 7 hari	25	artix	Artix	470
+Terpopuler 7 hari	26	omegalinux	OmegaLinux	446
+Terpopuler 7 hari	27	4mlinux	4MLinux	445
+Terpopuler 7 hari	28	sloth	Sloth	443
+Terpopuler 7 hari	29	maze	Maze	433
+Terpopuler 7 hari	30	q4os	Q4OS	428
+Terpopuler 7 hari	31	stormos	StormOS	384
+Terpopuler 7 hari	32	void	Void	376
+Terpopuler 7 hari	33	quarkos	Quarkos	358
+Terpopuler 7 hari	34	lajtlinux	LajtLinux	347
+Terpopuler 7 hari	35	biglinux	BigLinux	343
+Terpopuler 7 hari	36	proton	Proton	342
+Terpopuler 7 hari	37	deepin	deepin	339
+Terpopuler 7 hari	38	voyager	Voyager	338
+Terpopuler 7 hari	39	soplos	Soplos	337
+Terpopuler 7 hari	40	nebula	Nebula	333
+Terpopuler 7 hari	41	milis	Milis	330
+Terpopuler 7 hari	42	freebsd	FreeBSD	329
+Terpopuler 7 hari	43	antix	antiX	327
+Terpopuler 7 hari	44	parrot	Parrot	326
+Terpopuler 7 hari	45	mabox	Mabox	319
+Terpopuler 7 hari	46	kiro	Kiro	317
+Terpopuler 7 hari	47	quirinux	Quirinux	315
+Terpopuler 7 hari	48	gentoo	Gentoo	313
+Terpopuler 7 hari	49	ph4ntxm	PH4NTXM	308
+Terpopuler 7 hari	50	fuss	FUSS	299
+Terpopuler 7 hari	51	zimaos	ZimaOS	295
+Terpopuler 7 hari	52	chromeos	ChromeOS	288
+Terpopuler 7 hari	53	tromjaro	TROMjaro	284
+Terpopuler 7 hari	54	veldmuis	Veldmuis	267
+Terpopuler 7 hari	55	elementary	elementary	266
+Terpopuler 7 hari	56	nobara	Nobara	257
+Terpopuler 7 hari	57	nagisinnra	NagisinnraLinux	255
+Terpopuler 7 hari	58	pclinuxos	PCLinuxOS	252
+Terpopuler 7 hari	59	tuxedo	TUXEDO	252
+Terpopuler 7 hari	60	slax	Slax	250
+Terpopuler 7 hari	61	kubuntu	Kubuntu	249
+Terpopuler 7 hari	62	fydeos	FydeOS	239
+Terpopuler 7 hari	63	linkat	Linkat	238
+Terpopuler 7 hari	64	relianoid	RELIANOID	237
+Terpopuler 7 hari	65	alma	AlmaLinux	235
+Terpopuler 7 hari	66	axos	AxOS	233
+Terpopuler 7 hari	67	raspios	RasPiOS	230
+Terpopuler 7 hari	68	alpine	Alpine	227
+Terpopuler 7 hari	69	rocky	Rocky	227
+Terpopuler 7 hari	70	sparky	SparkyLinux	223
+Terpopuler 7 hari	71	winux	Winux	223
+Terpopuler 7 hari	72	matrixos	matrixOS	223
+Terpopuler 7 hari	73	modos	MODOS	219
+Terpopuler 7 hari	74	bros	Br OS	218
+Terpopuler 7 hari	75	kali	Kali	213
+Terpopuler 7 hari	76	rakuos	RakuOS	211
+Terpopuler 7 hari	77	lubuntu	Lubuntu	210
+Terpopuler 7 hari	78	sweetpotatos	SweetPotatOs	210
+Terpopuler 7 hari	79	wasd	WASD	208
+Terpopuler 7 hari	80	talos	Talos	207
+Terpopuler 7 hari	81	agarimos	AgarimOS	204
+Terpopuler 7 hari	82	kdelinux	KDE Linux	204
+Terpopuler 7 hari	83	devuan	Devuan	200
+Terpopuler 7 hari	84	puppy	Puppy	199
+Terpopuler 7 hari	85	mageia	Mageia	195
+Terpopuler 7 hari	86	lite	Lite	191
+Terpopuler 7 hari	87	minios	MiniOS	188
+Terpopuler 7 hari	88	tails	Tails	187
+Terpopuler 7 hari	89	redhat	Red Hat	185
+Terpopuler 7 hari	90	slackware	Slackware	185
+Terpopuler 7 hari	91	aerynos	aerynOS	185
+Terpopuler 7 hari	92	calam	Calam	181
+Terpopuler 7 hari	93	cutefish	Cutefish	178
+Terpopuler 7 hari	94	garuda	Garuda	176
+Terpopuler 7 hari	95	gnomeos	GNOME OS	175
+Terpopuler 7 hari	96	hackeros	HackerOS	174
+Terpopuler 7 hari	97	volnos	VolnOS	172
+Terpopuler 7 hari	98	solus	Solus	171
+Terpopuler 7 hari	99	steamos	SteamOS	171
+Terpopuler 7 hari	100	kdeneon	KDE neon	169
+Terpopuler 30 hari	1	cachyos	CachyOS	2590
+Terpopuler 30 hari	2	mint	Mint	2035
+Terpopuler 30 hari	3	fedora	Fedora	1413
+Terpopuler 30 hari	4	mx	MX Linux	1337
+Terpopuler 30 hari	5	omarchy	Omarchy	1191
+Terpopuler 30 hari	6	debian	Debian	1088
+Terpopuler 30 hari	7	popos	Pop!_OS	1037
+Terpopuler 30 hari	8	anduin	AnduinOS	836
+Terpopuler 30 hari	9	bazzite	Bazzite	800
+Terpopuler 30 hari	10	zorin	Zorin	767
+Terpopuler 30 hari	11	ubuntu	Ubuntu	709
+Terpopuler 30 hari	12	arch	Arch	651
+Terpopuler 30 hari	13	opensuse	openSUSE	647
+Terpopuler 30 hari	14	manjaro	Manjaro	631
+Terpopuler 30 hari	15	kaos	KaOS	609
+Terpopuler 30 hari	16	artix	Artix	585
+Terpopuler 30 hari	17	endeavour	EndeavourOS	570
+Terpopuler 30 hari	18	alma	AlmaLinux	555
+Terpopuler 30 hari	19	slax	Slax	548
+Terpopuler 30 hari	20	rocky	Rocky	498
+Terpopuler 30 hari	21	pearos	pearOS	483
+Terpopuler 30 hari	22	pikaos	PikaOS	451
+Terpopuler 30 hari	23	redhat	Red Hat	448
+Terpopuler 30 hari	24	peppermint	Peppermint	420
+Terpopuler 30 hari	25	nixos	NixOS	416
+Terpopuler 30 hari	26	q4os	Q4OS	410
+Terpopuler 30 hari	27	xxri	XXRI	410
+Terpopuler 30 hari	28	openkylin	openKylin	394
+Terpopuler 30 hari	29	antix	antiX	386
+Terpopuler 30 hari	30	deepin	deepin	382
+Terpopuler 30 hari	31	rakuos	RakuOS	361
+Terpopuler 30 hari	32	biglinux	BigLinux	353
+Terpopuler 30 hari	33	aerynos	aerynOS	352
+Terpopuler 30 hari	34	void	Void	343
+Terpopuler 30 hari	35	freebsd	FreeBSD	336
+Terpopuler 30 hari	36	backbox	BackBox	333
+Terpopuler 30 hari	37	pclinuxos	PCLinuxOS	324
+Terpopuler 30 hari	38	alpine	Alpine	314
+Terpopuler 30 hari	39	capivaraos	CapivaraOS	314
+Terpopuler 30 hari	40	openindiana	OpenIndiana	307
+Terpopuler 30 hari	41	nobara	Nobara	291
+Terpopuler 30 hari	42	tuxedo	TUXEDO	291
+Terpopuler 30 hari	43	chromeos	ChromeOS	284
+Terpopuler 30 hari	44	zimaos	ZimaOS	282
+Terpopuler 30 hari	45	lite	Lite	276
+Terpopuler 30 hari	46	nebios	NebiOS	276
+Terpopuler 30 hari	47	lilidog	Lilidog	274
+Terpopuler 30 hari	48	lcos	LCOS	270
+Terpopuler 30 hari	49	kubuntu	Kubuntu	269
+Terpopuler 30 hari	50	hackeros	HackerOS	260
+Terpopuler 30 hari	51	lubuntu	Lubuntu	251
+Terpopuler 30 hari	52	puppy	Puppy	250
+Terpopuler 30 hari	53	elementary	elementary	250
+Terpopuler 30 hari	54	soplos	Soplos	248
+Terpopuler 30 hari	55	kdelinux	KDE Linux	244
+Terpopuler 30 hari	56	winux	Winux	242
+Terpopuler 30 hari	57	kali	Kali	240
+Terpopuler 30 hari	58	avlinux	AV Linux	239
+Terpopuler 30 hari	59	fydeos	FydeOS	239
 Terpopuler 30 hari	60	chimera	Chimera	233
-Terpopuler 30 hari	61	ghostbsd	GhostBSD	231
-Terpopuler 30 hari	62	gnomeos	GNOME OS	229
+Terpopuler 30 hari	61	tails	Tails	228
+Terpopuler 30 hari	62	ph4ntxm	PH4NTXM	224
 Terpopuler 30 hari	63	sparky	SparkyLinux	224
-Terpopuler 30 hari	64	soplos	Soplos	220
-Terpopuler 30 hari	65	easyos	EasyOS	216
-Terpopuler 30 hari	66	ph4ntxm	PH4NTXM	211
-Terpopuler 30 hari	67	carotos	CarotOS	210
-Terpopuler 30 hari	68	mageia	Mageia	210
-Terpopuler 30 hari	69	minios	MiniOS	208
-Terpopuler 30 hari	70	ludora	Ludora	207
-Terpopuler 30 hari	71	slackware	Slackware	207
-Terpopuler 30 hari	72	devuan	Devuan	206
-Terpopuler 30 hari	73	porteux	PorteuX	204
-Terpopuler 30 hari	74	xubuntu	Xubuntu	202
-Terpopuler 30 hari	75	besgnulinux	Besgnulinux	199
-Terpopuler 30 hari	76	voyager	Voyager	197
-Terpopuler 30 hari	77	ml4w	ML4W	196
-Terpopuler 30 hari	78	parrot	Parrot	195
-Terpopuler 30 hari	79	garuda	Garuda	191
-Terpopuler 30 hari	80	solus	Solus	191
-Terpopuler 30 hari	81	superlite	Super Lite	189
-Terpopuler 30 hari	82	kdeneon	KDE neon	187
-Terpopuler 30 hari	83	omegalinux	OmegaLinux	187
-Terpopuler 30 hari	84	cutefish	Cutefish	182
-Terpopuler 30 hari	85	mocaccinoos	MocaccinoOS	179
-Terpopuler 30 hari	86	steamos	SteamOS	177
-Terpopuler 30 hari	87	abora	Abora	175
-Terpopuler 30 hari	88	maze	Maze	174
-Terpopuler 30 hari	89	kolibri	KolibriOS	171
-Terpopuler 30 hari	90	vailuxos	VailuxOS	170
-Terpopuler 30 hari	91	ultramarine	Ultramarine	169
-Terpopuler 30 hari	92	lyra	Lyra	164
+Terpopuler 30 hari	64	easyos	EasyOS	217
+Terpopuler 30 hari	65	ghostbsd	GhostBSD	214
+Terpopuler 30 hari	66	gnomeos	GNOME OS	211
+Terpopuler 30 hari	67	mageia	Mageia	210
+Terpopuler 30 hari	68	voyager	Voyager	210
+Terpopuler 30 hari	69	ludora	Ludora	208
+Terpopuler 30 hari	70	slackware	Slackware	208
+Terpopuler 30 hari	71	minios	MiniOS	206
+Terpopuler 30 hari	72	devuan	Devuan	204
+Terpopuler 30 hari	73	xubuntu	Xubuntu	198
+Terpopuler 30 hari	74	besgnulinux	Besgnulinux	197
+Terpopuler 30 hari	75	cutefish	Cutefish	196
+Terpopuler 30 hari	76	ml4w	ML4W	196
+Terpopuler 30 hari	77	parrot	Parrot	195
+Terpopuler 30 hari	78	omegalinux	OmegaLinux	193
+Terpopuler 30 hari	79	solus	Solus	190
+Terpopuler 30 hari	80	garuda	Garuda	189
+Terpopuler 30 hari	81	gentoo	Gentoo	188
+Terpopuler 30 hari	82	superlite	Super Lite	188
+Terpopuler 30 hari	83	kdeneon	KDE neon	186
+Terpopuler 30 hari	84	mocaccinoos	MocaccinoOS	178
+Terpopuler 30 hari	85	abora	Abora	176
+Terpopuler 30 hari	86	steamos	SteamOS	176
+Terpopuler 30 hari	87	carotos	CarotOS	171
+Terpopuler 30 hari	88	kolibri	KolibriOS	170
+Terpopuler 30 hari	89	proxmox	Proxmox	169
+Terpopuler 30 hari	90	ultramarine	Ultramarine	169
+Terpopuler 30 hari	91	vailuxos	VailuxOS	169
+Terpopuler 30 hari	92	maze	Maze	167
 Terpopuler 30 hari	93	shanios	Shanios	164
-Terpopuler 30 hari	94	zelixos	ZelixOS	161
+Terpopuler 30 hari	94	hybridd77	hybrid-d77	162
 Terpopuler 30 hari	95	desert	DESERT	160
-Terpopuler 30 hari	96	gentoo	Gentoo	158
-Terpopuler 30 hari	97	q83	Linux Q83	158
-Terpopuler 30 hari	98	nagisinnra	NagisinnraLinux	157
-Terpopuler 30 hari	99	kiro	Kiro	155
-Terpopuler 30 hari	100	archbang	ArchBANG	153
-Terpopuler 3 bulan	1	cachyos	CachyOS	2461
-Terpopuler 3 bulan	2	mint	Mint	1752
-Terpopuler 3 bulan	3	mx	MX Linux	1459
-Terpopuler 3 bulan	4	fedora	Fedora	1214
+Terpopuler 30 hari	96	kiro	Kiro	160
+Terpopuler 30 hari	97	porteux	PorteuX	160
+Terpopuler 30 hari	98	matrixos	matrixOS	160
+Terpopuler 30 hari	99	nagisinnra	NagisinnraLinux	158
+Terpopuler 30 hari	100	planetatecno	Planeta Tecno	157
+Terpopuler 3 bulan	1	cachyos	CachyOS	2454
+Terpopuler 3 bulan	2	mint	Mint	1771
+Terpopuler 3 bulan	3	mx	MX Linux	1458
+Terpopuler 3 bulan	4	fedora	Fedora	1216
 Terpopuler 3 bulan	5	debian	Debian	1104
-Terpopuler 3 bulan	6	omarchy	Omarchy	1059
-Terpopuler 3 bulan	7	popos	Pop!_OS	950
-Terpopuler 3 bulan	8	ubuntu	Ubuntu	895
-Terpopuler 3 bulan	9	zorin	Zorin	795
-Terpopuler 3 bulan	10	bazzite	Bazzite	784
-Terpopuler 3 bulan	11	anduin	AnduinOS	673
-Terpopuler 3 bulan	12	endeavour	EndeavourOS	644
-Terpopuler 3 bulan	13	arch	Arch	643
-Terpopuler 3 bulan	14	manjaro	Manjaro	616
-Terpopuler 3 bulan	15	opensuse	openSUSE	615
-Terpopuler 3 bulan	16	artix	Artix	602
-Terpopuler 3 bulan	17	pikaos	PikaOS	581
+Terpopuler 3 bulan	6	omarchy	Omarchy	1082
+Terpopuler 3 bulan	7	popos	Pop!_OS	952
+Terpopuler 3 bulan	8	ubuntu	Ubuntu	890
+Terpopuler 3 bulan	9	zorin	Zorin	793
+Terpopuler 3 bulan	10	bazzite	Bazzite	779
+Terpopuler 3 bulan	11	anduin	AnduinOS	679
+Terpopuler 3 bulan	12	arch	Arch	655
+Terpopuler 3 bulan	13	endeavour	EndeavourOS	632
+Terpopuler 3 bulan	14	manjaro	Manjaro	614
+Terpopuler 3 bulan	15	opensuse	openSUSE	614
+Terpopuler 3 bulan	16	artix	Artix	606
+Terpopuler 3 bulan	17	pikaos	PikaOS	573
 Terpopuler 3 bulan	18	pearos	pearOS	488
-Terpopuler 3 bulan	19	q4os	Q4OS	474
-Terpopuler 3 bulan	20	nixos	NixOS	457
-Terpopuler 3 bulan	21	biglinux	BigLinux	443
-Terpopuler 3 bulan	22	antix	antiX	420
-Terpopuler 3 bulan	23	void	Void	395
-Terpopuler 3 bulan	24	tuxedo	TUXEDO	343
-Terpopuler 3 bulan	25	alma	AlmaLinux	341
-Terpopuler 3 bulan	26	nobara	Nobara	332
-Terpopuler 3 bulan	27	rakuos	RakuOS	321
-Terpopuler 3 bulan	28	freebsd	FreeBSD	319
+Terpopuler 3 bulan	19	nixos	NixOS	462
+Terpopuler 3 bulan	20	q4os	Q4OS	458
+Terpopuler 3 bulan	21	biglinux	BigLinux	441
+Terpopuler 3 bulan	22	antix	antiX	419
+Terpopuler 3 bulan	23	void	Void	394
+Terpopuler 3 bulan	24	alma	AlmaLinux	342
+Terpopuler 3 bulan	25	tuxedo	TUXEDO	340
+Terpopuler 3 bulan	26	nobara	Nobara	325
+Terpopuler 3 bulan	27	freebsd	FreeBSD	318
+Terpopuler 3 bulan	28	rakuos	RakuOS	318
 Terpopuler 3 bulan	29	alpine	Alpine	313
-Terpopuler 3 bulan	30	chromeos	ChromeOS	313
-Terpopuler 3 bulan	31	kubuntu	Kubuntu	313
-Terpopuler 3 bulan	32	kaos	KaOS	308
+Terpopuler 3 bulan	30	kaos	KaOS	313
+Terpopuler 3 bulan	31	kubuntu	Kubuntu	311
+Terpopuler 3 bulan	32	chromeos	ChromeOS	310
 Terpopuler 3 bulan	33	pclinuxos	PCLinuxOS	307
-Terpopuler 3 bulan	34	elementary	elementary	291
-Terpopuler 3 bulan	35	zimaos	ZimaOS	287
-Terpopuler 3 bulan	36	rocky	Rocky	277
-Terpopuler 3 bulan	37	fydeos	FydeOS	274
+Terpopuler 3 bulan	34	elementary	elementary	289
+Terpopuler 3 bulan	35	zimaos	ZimaOS	288
+Terpopuler 3 bulan	36	rocky	Rocky	278
+Terpopuler 3 bulan	37	fydeos	FydeOS	272
 Terpopuler 3 bulan	38	lite	Lite	272
 Terpopuler 3 bulan	39	kali	Kali	265
-Terpopuler 3 bulan	40	lubuntu	Lubuntu	263
-Terpopuler 3 bulan	41	winux	Winux	257
-Terpopuler 3 bulan	42	openkylin	openKylin	253
-Terpopuler 3 bulan	43	puppy	Puppy	252
-Terpopuler 3 bulan	44	peppermint	Peppermint	248
+Terpopuler 3 bulan	40	lubuntu	Lubuntu	264
+Terpopuler 3 bulan	41	peppermint	Peppermint	258
+Terpopuler 3 bulan	42	winux	Winux	258
+Terpopuler 3 bulan	43	puppy	Puppy	251
+Terpopuler 3 bulan	44	lcos	LCOS	247
 Terpopuler 3 bulan	45	sparky	SparkyLinux	247
-Terpopuler 3 bulan	46	lcos	LCOS	245
-Terpopuler 3 bulan	47	tails	Tails	244
-Terpopuler 3 bulan	48	redhat	Red Hat	241
-Terpopuler 3 bulan	49	aerynos	aerynOS	241
-Terpopuler 3 bulan	50	voyager	Voyager	240
+Terpopuler 3 bulan	46	tails	Tails	245
+Terpopuler 3 bulan	47	voyager	Voyager	245
+Terpopuler 3 bulan	48	redhat	Red Hat	242
+Terpopuler 3 bulan	49	openkylin	openKylin	242
+Terpopuler 3 bulan	50	aerynos	aerynOS	240
 Terpopuler 3 bulan	51	hackeros	HackerOS	237
 Terpopuler 3 bulan	52	kdelinux	KDE Linux	234
-Terpopuler 3 bulan	53	xubuntu	Xubuntu	233
-Terpopuler 3 bulan	54	minios	MiniOS	230
-Terpopuler 3 bulan	55	mageia	Mageia	225
+Terpopuler 3 bulan	53	xubuntu	Xubuntu	232
+Terpopuler 3 bulan	54	minios	MiniOS	229
+Terpopuler 3 bulan	55	desert	DESERT	226
 Terpopuler 3 bulan	56	besgnulinux	Besgnulinux	224
-Terpopuler 3 bulan	57	desert	DESERT	224
-Terpopuler 3 bulan	58	parrot	Parrot	222
-Terpopuler 3 bulan	59	nebios	NebiOS	216
+Terpopuler 3 bulan	57	mageia	Mageia	223
+Terpopuler 3 bulan	58	parrot	Parrot	223
+Terpopuler 3 bulan	59	soplos	Soplos	222
 Terpopuler 3 bulan	60	devuan	Devuan	215
-Terpopuler 3 bulan	61	funos	FunOS	212
-Terpopuler 3 bulan	62	garuda	Garuda	212
-Terpopuler 3 bulan	63	ghostbsd	GhostBSD	210
-Terpopuler 3 bulan	64	soplos	Soplos	210
-Terpopuler 3 bulan	65	reactos	ReactOS	209
-Terpopuler 3 bulan	66	deepin	deepin	209
-Terpopuler 3 bulan	67	gnomeos	GNOME OS	206
-Terpopuler 3 bulan	68	kdeneon	KDE neon	202
-Terpopuler 3 bulan	69	vailuxos	VailuxOS	201
-Terpopuler 3 bulan	70	solus	Solus	200
-Terpopuler 3 bulan	71	easyos	EasyOS	195
-Terpopuler 3 bulan	72	abora	Abora	191
-Terpopuler 3 bulan	73	steamos	SteamOS	189
-Terpopuler 3 bulan	74	slackware	Slackware	188
+Terpopuler 3 bulan	61	nebios	NebiOS	215
+Terpopuler 3 bulan	62	deepin	deepin	212
+Terpopuler 3 bulan	63	ghostbsd	GhostBSD	211
+Terpopuler 3 bulan	64	garuda	Garuda	210
+Terpopuler 3 bulan	65	funos	FunOS	208
+Terpopuler 3 bulan	66	gnomeos	GNOME OS	205
+Terpopuler 3 bulan	67	kdeneon	KDE neon	202
+Terpopuler 3 bulan	68	vailuxos	VailuxOS	201
+Terpopuler 3 bulan	69	solus	Solus	200
+Terpopuler 3 bulan	70	easyos	EasyOS	195
+Terpopuler 3 bulan	71	slax	Slax	194
+Terpopuler 3 bulan	72	lilidog	Lilidog	189
+Terpopuler 3 bulan	73	slackware	Slackware	189
+Terpopuler 3 bulan	74	steamos	SteamOS	189
 Terpopuler 3 bulan	75	mocaccinoos	MocaccinoOS	187
-Terpopuler 3 bulan	76	exton	Exton	184
-Terpopuler 3 bulan	77	lilidog	Lilidog	181
-Terpopuler 3 bulan	78	slax	Slax	181
+Terpopuler 3 bulan	76	reactos	ReactOS	185
+Terpopuler 3 bulan	77	gentoo	Gentoo	184
+Terpopuler 3 bulan	78	exton	Exton	183
 Terpopuler 3 bulan	79	synex	Synex	179
-Terpopuler 3 bulan	80	archbang	ArchBANG	178
-Terpopuler 3 bulan	81	avlinux	AV Linux	177
-Terpopuler 3 bulan	82	gentoo	Gentoo	174
-Terpopuler 3 bulan	83	essora	Essora	172
-Terpopuler 3 bulan	84	omegalinux	OmegaLinux	172
-Terpopuler 3 bulan	85	xxri	XXRI	171
-Terpopuler 3 bulan	86	mainstream	Mainstream	167
-Terpopuler 3 bulan	87	openmandriva	OpenMandriva	164
-Terpopuler 3 bulan	88	qubes	Qubes	163
-Terpopuler 3 bulan	89	vendefoul	Vendefoul	163
-Terpopuler 3 bulan	90	calamaroos	CalamaroOS	162
-Terpopuler 3 bulan	91	talos	Talos	161
-Terpopuler 3 bulan	92	umbrelos	umbrelOS	159
-Terpopuler 3 bulan	93	q83	Linux Q83	157
-Terpopuler 3 bulan	94	spaced	Spaced	157
+Terpopuler 3 bulan	80	avlinux	AV Linux	178
+Terpopuler 3 bulan	81	archbang	ArchBANG	178
+Terpopuler 3 bulan	82	omegalinux	OmegaLinux	174
+Terpopuler 3 bulan	83	essora	Essora	173
+Terpopuler 3 bulan	84	xxri	XXRI	172
+Terpopuler 3 bulan	85	abora	Abora	170
+Terpopuler 3 bulan	86	sweetpotatos	SweetPotatOs	166
+Terpopuler 3 bulan	87	mainstream	Mainstream	165
+Terpopuler 3 bulan	88	openmandriva	OpenMandriva	165
+Terpopuler 3 bulan	89	vendefoul	Vendefoul	164
+Terpopuler 3 bulan	90	qubes	Qubes	163
+Terpopuler 3 bulan	91	calamaroos	CalamaroOS	162
+Terpopuler 3 bulan	92	talos	Talos	162
+Terpopuler 3 bulan	93	umbrelos	umbrelOS	159
+Terpopuler 3 bulan	94	q83	Linux Q83	157
 Terpopuler 3 bulan	95	ultramarine	Ultramarine	157
-Terpopuler 3 bulan	96	dragonos	DragonOS	153
-Terpopuler 3 bulan	97	maze	Maze	152
-Terpopuler 3 bulan	98	sweetpotatos	SweetPotatOs	152
-Terpopuler 3 bulan	99	centos	CentOS	151
-Terpopuler 3 bulan	100	magos	MagOS	147
-Terpopuler 6 bulan	1	cachyos	CachyOS	2474
-Terpopuler 6 bulan	2	mint	Mint	1660
-Terpopuler 6 bulan	3	mx	MX Linux	1383
+Terpopuler 3 bulan	96	maze	Maze	155
+Terpopuler 3 bulan	97	spaced	Spaced	155
+Terpopuler 3 bulan	98	dragonos	DragonOS	152
+Terpopuler 3 bulan	99	centos	CentOS	150
+Terpopuler 3 bulan	100	nagisinnra	NagisinnraLinux	148
+Terpopuler 6 bulan	1	cachyos	CachyOS	2470
+Terpopuler 6 bulan	2	mint	Mint	1669
+Terpopuler 6 bulan	3	mx	MX Linux	1380
 Terpopuler 6 bulan	4	debian	Debian	1061
 Terpopuler 6 bulan	5	fedora	Fedora	1050
-Terpopuler 6 bulan	6	popos	Pop!_OS	979
-Terpopuler 6 bulan	7	zorin	Zorin	831
-Terpopuler 6 bulan	8	ubuntu	Ubuntu	804
-Terpopuler 6 bulan	9	omarchy	Omarchy	758
-Terpopuler 6 bulan	10	bazzite	Bazzite	748
-Terpopuler 6 bulan	11	endeavour	EndeavourOS	674
-Terpopuler 6 bulan	12	anduin	AnduinOS	660
-Terpopuler 6 bulan	13	manjaro	Manjaro	660
-Terpopuler 6 bulan	14	pikaos	PikaOS	630
+Terpopuler 6 bulan	6	popos	Pop!_OS	981
+Terpopuler 6 bulan	7	zorin	Zorin	829
+Terpopuler 6 bulan	8	ubuntu	Ubuntu	803
+Terpopuler 6 bulan	9	omarchy	Omarchy	770
+Terpopuler 6 bulan	10	bazzite	Bazzite	745
+Terpopuler 6 bulan	11	endeavour	EndeavourOS	671
+Terpopuler 6 bulan	12	anduin	AnduinOS	663
+Terpopuler 6 bulan	13	manjaro	Manjaro	658
+Terpopuler 6 bulan	14	pikaos	PikaOS	628
 Terpopuler 6 bulan	15	opensuse	openSUSE	558
-Terpopuler 6 bulan	16	arch	Arch	531
-Terpopuler 6 bulan	17	artix	Artix	495
-Terpopuler 6 bulan	18	biglinux	BigLinux	469
-Terpopuler 6 bulan	19	pearos	pearOS	458
-Terpopuler 6 bulan	20	nixos	NixOS	444
-Terpopuler 6 bulan	21	void	Void	430
-Terpopuler 6 bulan	22	antix	antiX	409
-Terpopuler 6 bulan	23	nobara	Nobara	386
+Terpopuler 6 bulan	16	arch	Arch	532
+Terpopuler 6 bulan	17	artix	Artix	497
+Terpopuler 6 bulan	18	biglinux	BigLinux	468
+Terpopuler 6 bulan	19	pearos	pearOS	461
+Terpopuler 6 bulan	20	nixos	NixOS	435
+Terpopuler 6 bulan	21	void	Void	427
+Terpopuler 6 bulan	22	antix	antiX	408
+Terpopuler 6 bulan	23	nobara	Nobara	384
 Terpopuler 6 bulan	24	q4os	Q4OS	382
-Terpopuler 6 bulan	25	tuxedo	TUXEDO	366
-Terpopuler 6 bulan	26	freebsd	FreeBSD	334
+Terpopuler 6 bulan	25	tuxedo	TUXEDO	367
+Terpopuler 6 bulan	26	freebsd	FreeBSD	332
 Terpopuler 6 bulan	27	chromeos	ChromeOS	319
-Terpopuler 6 bulan	28	pclinuxos	PCLinuxOS	318
-Terpopuler 6 bulan	29	fydeos	FydeOS	315
-Terpopuler 6 bulan	30	elementary	elementary	312
-Terpopuler 6 bulan	31	alpine	Alpine	311
-Terpopuler 6 bulan	32	zimaos	ZimaOS	292
+Terpopuler 6 bulan	28	pclinuxos	PCLinuxOS	316
+Terpopuler 6 bulan	29	fydeos	FydeOS	313
+Terpopuler 6 bulan	30	alpine	Alpine	311
+Terpopuler 6 bulan	31	elementary	elementary	311
+Terpopuler 6 bulan	32	zimaos	ZimaOS	293
 Terpopuler 6 bulan	33	mageia	Mageia	290
-Terpopuler 6 bulan	34	lite	Lite	271
-Terpopuler 6 bulan	35	kali	Kali	270
-Terpopuler 6 bulan	36	kaos	KaOS	267
-Terpopuler 6 bulan	37	kubuntu	Kubuntu	262
-Terpopuler 6 bulan	38	puppy	Puppy	261
-Terpopuler 6 bulan	39	rakuos	RakuOS	261
-Terpopuler 6 bulan	40	garuda	Garuda	259
+Terpopuler 6 bulan	34	kali	Kali	270
+Terpopuler 6 bulan	35	kaos	KaOS	269
+Terpopuler 6 bulan	36	rakuos	RakuOS	263
+Terpopuler 6 bulan	37	kubuntu	Kubuntu	261
+Terpopuler 6 bulan	38	lite	Lite	260
+Terpopuler 6 bulan	39	garuda	Garuda	258
+Terpopuler 6 bulan	40	puppy	Puppy	258
 Terpopuler 6 bulan	41	aerynos	aerynOS	256
-Terpopuler 6 bulan	42	alma	AlmaLinux	255
-Terpopuler 6 bulan	43	minios	MiniOS	252
-Terpopuler 6 bulan	44	sparky	SparkyLinux	252
-Terpopuler 6 bulan	45	steamos	SteamOS	248
+Terpopuler 6 bulan	42	alma	AlmaLinux	253
+Terpopuler 6 bulan	43	sparky	SparkyLinux	253
+Terpopuler 6 bulan	44	minios	MiniOS	250
+Terpopuler 6 bulan	45	steamos	SteamOS	250
 Terpopuler 6 bulan	46	hackeros	HackerOS	247
 Terpopuler 6 bulan	47	tails	Tails	246
-Terpopuler 6 bulan	48	kdelinux	KDE Linux	233
-Terpopuler 6 bulan	49	kdeneon	KDE neon	225
-Terpopuler 6 bulan	50	winux	Winux	223
-Terpopuler 6 bulan	51	soplos	Soplos	221
+Terpopuler 6 bulan	48	kdelinux	KDE Linux	232
+Terpopuler 6 bulan	49	soplos	Soplos	228
+Terpopuler 6 bulan	50	kdeneon	KDE neon	224
+Terpopuler 6 bulan	51	winux	Winux	224
 Terpopuler 6 bulan	52	devuan	Devuan	213
 Terpopuler 6 bulan	53	easyos	EasyOS	213
-Terpopuler 6 bulan	54	mocaccinoos	MocaccinoOS	213
-Terpopuler 6 bulan	55	rocky	Rocky	213
-Terpopuler 6 bulan	56	lubuntu	Lubuntu	212
-Terpopuler 6 bulan	57	ultramarine	Ultramarine	210
-Terpopuler 6 bulan	58	deepin	deepin	207
-Terpopuler 6 bulan	59	solus	Solus	202
-Terpopuler 6 bulan	60	gnomeos	GNOME OS	200
-Terpopuler 6 bulan	61	parrot	Parrot	198
-Terpopuler 6 bulan	62	peppermint	Peppermint	198
+Terpopuler 6 bulan	54	lubuntu	Lubuntu	211
+Terpopuler 6 bulan	55	rocky	Rocky	210
+Terpopuler 6 bulan	56	ultramarine	Ultramarine	210
+Terpopuler 6 bulan	57	mocaccinoos	MocaccinoOS	209
+Terpopuler 6 bulan	58	deepin	deepin	208
+Terpopuler 6 bulan	59	peppermint	Peppermint	203
+Terpopuler 6 bulan	60	solus	Solus	202
+Terpopuler 6 bulan	61	gnomeos	GNOME OS	200
+Terpopuler 6 bulan	62	parrot	Parrot	197
 Terpopuler 6 bulan	63	redhat	Red Hat	194
-Terpopuler 6 bulan	64	voyager	Voyager	194
+Terpopuler 6 bulan	64	voyager	Voyager	193
 Terpopuler 6 bulan	65	vailuxos	VailuxOS	190
-Terpopuler 6 bulan	66	archbang	ArchBANG	188
-Terpopuler 6 bulan	67	bluestar	Bluestar	188
-Terpopuler 6 bulan	68	xubuntu	Xubuntu	188
-Terpopuler 6 bulan	69	abora	Abora	185
-Terpopuler 6 bulan	70	openkylin	openKylin	184
+Terpopuler 6 bulan	66	archbang	ArchBANG	187
+Terpopuler 6 bulan	67	bluestar	Bluestar	187
+Terpopuler 6 bulan	68	xubuntu	Xubuntu	187
+Terpopuler 6 bulan	69	abora	Abora	186
+Terpopuler 6 bulan	70	gentoo	Gentoo	182
 Terpopuler 6 bulan	71	slackware	Slackware	181
-Terpopuler 6 bulan	72	exton	Exton	180
-Terpopuler 6 bulan	73	omegalinux	OmegaLinux	178
-Terpopuler 6 bulan	74	gentoo	Gentoo	177
-Terpopuler 6 bulan	75	synex	Synex	175
-Terpopuler 6 bulan	76	dragonos	DragonOS	173
-Terpopuler 6 bulan	77	lilidog	Lilidog	173
+Terpopuler 6 bulan	72	openkylin	openKylin	181
+Terpopuler 6 bulan	73	exton	Exton	180
+Terpopuler 6 bulan	74	lilidog	Lilidog	178
+Terpopuler 6 bulan	75	omegalinux	OmegaLinux	178
+Terpopuler 6 bulan	76	synex	Synex	174
+Terpopuler 6 bulan	77	dragonos	DragonOS	173
 Terpopuler 6 bulan	78	ghostbsd	GhostBSD	172
 Terpopuler 6 bulan	79	nebios	NebiOS	172
-Terpopuler 6 bulan	80	avlinux	AV Linux	171
-Terpopuler 6 bulan	81	funos	FunOS	170
-Terpopuler 6 bulan	82	reactos	ReactOS	170
-Terpopuler 6 bulan	83	desert	DESERT	168
-Terpopuler 6 bulan	84	besgnulinux	Besgnulinux	167
-Terpopuler 6 bulan	85	calamaroos	CalamaroOS	163
-Terpopuler 6 bulan	86	q83	Linux Q83	161
-Terpopuler 6 bulan	87	centos	CentOS	159
+Terpopuler 6 bulan	80	funos	FunOS	170
+Terpopuler 6 bulan	81	reactos	ReactOS	170
+Terpopuler 6 bulan	82	desert	DESERT	169
+Terpopuler 6 bulan	83	besgnulinux	Besgnulinux	166
+Terpopuler 6 bulan	84	calamaroos	CalamaroOS	164
+Terpopuler 6 bulan	85	q83	Linux Q83	162
+Terpopuler 6 bulan	86	avlinux	AV Linux	159
+Terpopuler 6 bulan	87	centos	CentOS	158
 Terpopuler 6 bulan	88	vanilla	Vanilla	158
 Terpopuler 6 bulan	89	tinycore	Tiny Core	157
-Terpopuler 6 bulan	90	talos	Talos	155
+Terpopuler 6 bulan	90	talos	Talos	156
 Terpopuler 6 bulan	91	porteux	PorteuX	149
-Terpopuler 6 bulan	92	openmandriva	OpenMandriva	148
-Terpopuler 6 bulan	93	ideal	iDeal	147
-Terpopuler 6 bulan	94	ultimate	Ultimate	146
-Terpopuler 6 bulan	95	mainstream	Mainstream	145
+Terpopuler 6 bulan	92	mainstream	Mainstream	147
+Terpopuler 6 bulan	93	openmandriva	OpenMandriva	147
+Terpopuler 6 bulan	94	ideal	iDeal	147
+Terpopuler 6 bulan	95	ultimate	Ultimate	146
 Terpopuler 6 bulan	96	agarimos	AgarimOS	144
 Terpopuler 6 bulan	97	magos	MagOS	144
 Terpopuler 6 bulan	98	commodore	Commodore	140
-Terpopuler 6 bulan	99	vendefoul	Vendefoul	140
-Terpopuler 6 bulan	100	refreshos	RefreshOS	138
-Terpopuler 12 bulan	1	cachyos	CachyOS	3105
-Terpopuler 12 bulan	2	mint	Mint	1951
-Terpopuler 12 bulan	3	mx	MX Linux	1673
+Terpopuler 6 bulan	99	refreshos	RefreshOS	140
+Terpopuler 6 bulan	100	vendefoul	Vendefoul	140
+Terpopuler 12 bulan	1	cachyos	CachyOS	3083
+Terpopuler 12 bulan	2	mint	Mint	1952
+Terpopuler 12 bulan	3	mx	MX Linux	1669
 Terpopuler 12 bulan	4	popos	Pop!_OS	1234
-Terpopuler 12 bulan	5	debian	Debian	1223
-Terpopuler 12 bulan	6	fedora	Fedora	1131
-Terpopuler 12 bulan	7	zorin	Zorin	1105
-Terpopuler 12 bulan	8	ubuntu	Ubuntu	928
-Terpopuler 12 bulan	9	endeavour	EndeavourOS	923
-Terpopuler 12 bulan	10	manjaro	Manjaro	869
-Terpopuler 12 bulan	11	bazzite	Bazzite	836
-Terpopuler 12 bulan	12	anduin	AnduinOS	691
-Terpopuler 12 bulan	13	pikaos	PikaOS	623
-Terpopuler 12 bulan	14	arch	Arch	622
-Terpopuler 12 bulan	15	opensuse	openSUSE	619
-Terpopuler 12 bulan	16	omarchy	Omarchy	618
-Terpopuler 12 bulan	17	nobara	Nobara	527
+Terpopuler 12 bulan	5	debian	Debian	1221
+Terpopuler 12 bulan	6	fedora	Fedora	1130
+Terpopuler 12 bulan	7	zorin	Zorin	1100
+Terpopuler 12 bulan	8	ubuntu	Ubuntu	926
+Terpopuler 12 bulan	9	endeavour	EndeavourOS	915
+Terpopuler 12 bulan	10	manjaro	Manjaro	867
+Terpopuler 12 bulan	11	bazzite	Bazzite	835
+Terpopuler 12 bulan	12	anduin	AnduinOS	690
+Terpopuler 12 bulan	13	arch	Arch	625
+Terpopuler 12 bulan	14	omarchy	Omarchy	625
+Terpopuler 12 bulan	15	pikaos	PikaOS	624
+Terpopuler 12 bulan	16	opensuse	openSUSE	618
+Terpopuler 12 bulan	17	nobara	Nobara	525
 Terpopuler 12 bulan	18	biglinux	BigLinux	523
-Terpopuler 12 bulan	19	antix	antiX	510
-Terpopuler 12 bulan	20	nixos	NixOS	492
-Terpopuler 12 bulan	21	artix	Artix	460
-Terpopuler 12 bulan	22	void	Void	435
+Terpopuler 12 bulan	19	antix	antiX	509
+Terpopuler 12 bulan	20	nixos	NixOS	487
+Terpopuler 12 bulan	21	artix	Artix	463
+Terpopuler 12 bulan	22	void	Void	436
 Terpopuler 12 bulan	23	elementary	elementary	434
-Terpopuler 12 bulan	24	q4os	Q4OS	425
-Terpopuler 12 bulan	25	pearos	pearOS	384
+Terpopuler 12 bulan	24	q4os	Q4OS	424
+Terpopuler 12 bulan	25	pearos	pearOS	387
 Terpopuler 12 bulan	26	freebsd	FreeBSD	375
 Terpopuler 12 bulan	27	alpine	Alpine	339
 Terpopuler 12 bulan	28	tuxedo	TUXEDO	336
-Terpopuler 12 bulan	29	minios	MiniOS	335
-Terpopuler 12 bulan	30	kdeneon	KDE neon	322
-Terpopuler 12 bulan	31	garuda	Garuda	319
+Terpopuler 12 bulan	29	minios	MiniOS	331
+Terpopuler 12 bulan	30	kdeneon	KDE neon	321
+Terpopuler 12 bulan	31	garuda	Garuda	318
 Terpopuler 12 bulan	32	kali	Kali	317
 Terpopuler 12 bulan	33	pclinuxos	PCLinuxOS	317
 Terpopuler 12 bulan	34	aerynos	aerynOS	315
 Terpopuler 12 bulan	35	puppy	Puppy	310
-Terpopuler 12 bulan	36	bluestar	Bluestar	307
-Terpopuler 12 bulan	37	mageia	Mageia	306
-Terpopuler 12 bulan	38	zimaos	ZimaOS	306
+Terpopuler 12 bulan	36	mageia	Mageia	306
+Terpopuler 12 bulan	37	zimaos	ZimaOS	306
+Terpopuler 12 bulan	38	bluestar	Bluestar	305
 Terpopuler 12 bulan	39	lite	Lite	299
 Terpopuler 12 bulan	40	sparky	SparkyLinux	296
 Terpopuler 12 bulan	41	fydeos	FydeOS	293
-Terpopuler 12 bulan	42	chromeos	ChromeOS	288
+Terpopuler 12 bulan	42	chromeos	ChromeOS	290
 Terpopuler 12 bulan	43	tails	Tails	288
-Terpopuler 12 bulan	44	kubuntu	Kubuntu	285
+Terpopuler 12 bulan	44	kubuntu	Kubuntu	284
 Terpopuler 12 bulan	45	parrot	Parrot	271
-Terpopuler 12 bulan	46	solus	Solus	270
-Terpopuler 12 bulan	47	hackeros	HackerOS	269
-Terpopuler 12 bulan	48	devuan	Devuan	266
-Terpopuler 12 bulan	49	kdelinux	KDE Linux	265
-Terpopuler 12 bulan	50	alma	AlmaLinux	261
+Terpopuler 12 bulan	46	hackeros	HackerOS	270
+Terpopuler 12 bulan	47	devuan	Devuan	265
+Terpopuler 12 bulan	48	kdelinux	KDE Linux	265
+Terpopuler 12 bulan	49	alma	AlmaLinux	260
+Terpopuler 12 bulan	50	solus	Solus	260
 Terpopuler 12 bulan	51	winux	Winux	256
-Terpopuler 12 bulan	52	gnomeos	GNOME OS	239
-Terpopuler 12 bulan	53	centos	CentOS	238
-Terpopuler 12 bulan	54	voyager	Voyager	238
-Terpopuler 12 bulan	55	exton	Exton	237
-Terpopuler 12 bulan	56	kaos	KaOS	233
+Terpopuler 12 bulan	52	gnomeos	GNOME OS	240
+Terpopuler 12 bulan	53	voyager	Voyager	239
+Terpopuler 12 bulan	54	centos	CentOS	237
+Terpopuler 12 bulan	55	exton	Exton	236
+Terpopuler 12 bulan	56	kaos	KaOS	230
 Terpopuler 12 bulan	57	easyos	EasyOS	229
-Terpopuler 12 bulan	58	gentoo	Gentoo	226
-Terpopuler 12 bulan	59	vailuxos	VailuxOS	222
+Terpopuler 12 bulan	58	gentoo	Gentoo	229
+Terpopuler 12 bulan	59	vailuxos	VailuxOS	220
 Terpopuler 12 bulan	60	lubuntu	Lubuntu	215
 Terpopuler 12 bulan	61	mocaccinoos	MocaccinoOS	215
-Terpopuler 12 bulan	62	rocky	Rocky	205
+Terpopuler 12 bulan	62	peppermint	Peppermint	206
 Terpopuler 12 bulan	63	funos	FunOS	204
-Terpopuler 12 bulan	64	peppermint	Peppermint	204
+Terpopuler 12 bulan	64	rocky	Rocky	203
 Terpopuler 12 bulan	65	deepin	deepin	203
 Terpopuler 12 bulan	66	slackware	Slackware	199
-Terpopuler 12 bulan	67	redhat	Red Hat	193
+Terpopuler 12 bulan	67	redhat	Red Hat	194
 Terpopuler 12 bulan	68	xubuntu	Xubuntu	193
 Terpopuler 12 bulan	69	omegalinux	OmegaLinux	192
-Terpopuler 12 bulan	70	nebios	NebiOS	190
-Terpopuler 12 bulan	71	rakuos	RakuOS	190
-Terpopuler 12 bulan	72	archbang	ArchBANG	188
-Terpopuler 12 bulan	73	ghostbsd	GhostBSD	188
-Terpopuler 12 bulan	74	avlinux	AV Linux	184
+Terpopuler 12 bulan	70	rakuos	RakuOS	191
+Terpopuler 12 bulan	71	archbang	ArchBANG	188
+Terpopuler 12 bulan	72	ghostbsd	GhostBSD	188
+Terpopuler 12 bulan	73	nebios	NebiOS	185
+Terpopuler 12 bulan	74	synex	Synex	185
 Terpopuler 12 bulan	75	besgnulinux	Besgnulinux	184
-Terpopuler 12 bulan	76	synex	Synex	184
-Terpopuler 12 bulan	77	tinycore	Tiny Core	184
-Terpopuler 12 bulan	78	ultramarine	Ultramarine	183
+Terpopuler 12 bulan	76	tinycore	Tiny Core	184
+Terpopuler 12 bulan	77	avlinux	AV Linux	182
+Terpopuler 12 bulan	78	ultramarine	Ultramarine	182
 Terpopuler 12 bulan	79	dragonos	DragonOS	179
-Terpopuler 12 bulan	80	talos	Talos	177
-Terpopuler 12 bulan	81	ultimate	Ultimate	177
+Terpopuler 12 bulan	80	ultimate	Ultimate	177
+Terpopuler 12 bulan	81	talos	Talos	176
 Terpopuler 12 bulan	82	commodore	Commodore	174
-Terpopuler 12 bulan	83	magos	MagOS	171
-Terpopuler 12 bulan	84	steamos	SteamOS	171
-Terpopuler 12 bulan	85	tromjaro	TROMjaro	170
+Terpopuler 12 bulan	83	steamos	SteamOS	172
+Terpopuler 12 bulan	84	magos	MagOS	171
+Terpopuler 12 bulan	85	tromjaro	TROMjaro	171
 Terpopuler 12 bulan	86	ideal	iDeal	170
 Terpopuler 12 bulan	87	vanilla	Vanilla	163
-Terpopuler 12 bulan	88	aurora	Aurora	160
-Terpopuler 12 bulan	89	lilidog	Lilidog	158
-Terpopuler 12 bulan	90	smartos	SmartOS	158
-Terpopuler 12 bulan	91	openmandriva	OpenMandriva	157
+Terpopuler 12 bulan	88	lilidog	Lilidog	161
+Terpopuler 12 bulan	89	aurora	Aurora	159
+Terpopuler 12 bulan	90	openmandriva	OpenMandriva	157
+Terpopuler 12 bulan	91	smartos	SmartOS	157
 Terpopuler 12 bulan	92	vendefoul	Vendefoul	157
 Terpopuler 12 bulan	93	archcraft	Archcraft	155
 Terpopuler 12 bulan	94	reactos	ReactOS	154
 Terpopuler 12 bulan	95	qubes	Qubes	152
-Terpopuler 12 bulan	96	modicia	MODICIA	148
-Terpopuler 12 bulan	97	porteux	PorteuX	148
-Terpopuler 12 bulan	98	kodachi	Kodachi	147
-Terpopuler 12 bulan	99	blendos	blendOS	147
-Terpopuler 12 bulan	100	agarimos	AgarimOS	146
-Sedang naik daun 30 hari	76	voyager	Voyager	1069
-Sedang naik daun 30 hari	26	nixos	NixOS	1061
-Sedang naik daun 30 hari	2	mint	Mint	966
-Sedang naik daun 30 hari	231	lajtlinux	LajtLinux	854
-Sedang naik daun 30 hari	66	ph4ntxm	PH4NTXM	588
-Sedang naik daun 30 hari	137	sloth	Sloth	588
-Sedang naik daun 30 hari	23	pikaos	PikaOS	583
-Sedang naik daun 30 hari	54	lilidog	Lilidog	557
-Sedang naik daun 30 hari	29	peppermint	Peppermint	515
-Sedang naik daun 30 hari	166	quarkos	Quarkos	450
-Sedang naik daun 30 hari	7	popos	Pop!_OS	403
-Sedang naik daun 30 hari	5	omarchy	Omarchy	395
-Sedang naik daun 30 hari	84	cutefish	Cutefish	387
-Sedang naik daun 30 hari	360	wasd	WASD	330
-Sedang naik daun 30 hari	103	proxmox	Proxmox	279
-Sedang naik daun 30 hari	120	clonezilla	Clonezilla	271
-Sedang naik daun 30 hari	15	kaos	KaOS	233
-Sedang naik daun 30 hari	108	matrixos	matrixOS	221
-Sedang naik daun 30 hari	300	linkat	Linkat	215
-Sedang naik daun 30 hari	8	anduin	AnduinOS	204
-Sedang naik daun 30 hari	31	deepin	deepin	192
-Sedang naik daun 30 hari	99	kiro	Kiro	186
-Sedang naik daun 30 hari	121	tromjaro	TROMjaro	186
-Sedang naik daun 30 hari	273	veldmuis	Veldmuis	158
-Sedang naik daun 30 hari	83	omegalinux	OmegaLinux	153
-Sedang naik daun 30 hari	255	volnos	VolnOS	151
-Sedang naik daun 30 hari	139	simpleos	Simple	139
-Sedang naik daun 30 hari	206	devario	Devario	136
-Sedang naik daun 30 hari	236	caelaris	Caelaris	122
-Sedang naik daun 30 hari	177	kumaos	kumaOS	122
-Sedang naik daun 30 hari	190	milis	Milis	118
-Sedang naik daun 30 hari	142	proton	Proton	118
-Sedang naik daun 30 hari	24	q4os	Q4OS	111
-Sedang naik daun 30 hari	140	arctic	Arctic	110
-Sedang naik daun 30 hari	38	backbox	BackBox	99
-Sedang naik daun 30 hari	214	quirinux	Quirinux	91
-Sedang naik daun 30 hari	147	nebula	Nebula	87
-Sedang naik daun 30 hari	127	talos	Talos	84
-Sedang naik daun 30 hari	145	axos	AxOS	79
-Sedang naik daun 30 hari	20	rocky	Rocky	77
-Sedang naik daun 30 hari	37	freebsd	FreeBSD	74
-Sedang naik daun 30 hari	261	astra	Astra	73
-Sedang naik daun 30 hari	213	bros	Br OS	70
-Sedang naik daun 30 hari	218	fuss	FUSS	70
-Sedang naik daun 30 hari	107	mainstream	Mainstream	65
-Sedang naik daun 30 hari	19	slax	Slax	63
-Sedang naik daun 30 hari	46	zimaos	ZimaOS	54
-Sedang naik daun 30 hari	180	wmlive	WM Live	52
-Sedang naik daun 30 hari	78	parrot	Parrot	50
-Sedang naik daun 30 hari	161	veltos	VeltOS	42
-Sedang naik daun 30 hari	25	xxri	XXRI	41
-Sedang naik daun 30 hari	205	univention	Univention	38
-Sedang naik daun 30 hari	75	besgnulinux	Besgnulinux	33
-Sedang naik daun 30 hari	179	butterbian	Butterbian	33
+Terpopuler 12 bulan	96	agarimos	AgarimOS	148
+Terpopuler 12 bulan	97	modicia	MODICIA	148
+Terpopuler 12 bulan	98	porteux	PorteuX	148
+Terpopuler 12 bulan	99	blendos	blendOS	148
+Terpopuler 12 bulan	100	kodachi	Kodachi	146
+Sedang naik daun 30 hari	166	planetatecno	Planeta Tecno	2644
+Sedang naik daun 30 hari	119	4mlinux	4MLinux	1704
+Sedang naik daun 30 hari	2	mint	Mint	730
+Sedang naik daun 30 hari	299	modos	MODOS	600
+Sedang naik daun 30 hari	87	gentoo	Gentoo	545
+Sedang naik daun 30 hari	260	austrumi	AUSTRUMI	541
+Sedang naik daun 30 hari	23	pikaos	PikaOS	538
+Sedang naik daun 30 hari	186	sweetpotatos	SweetPotatOs	531
+Sedang naik daun 30 hari	27	peppermint	Peppermint	447
+Sedang naik daun 30 hari	230	raspios	RasPiOS	428
+Sedang naik daun 30 hari	118	sloth	Sloth	426
+Sedang naik daun 30 hari	49	lilidog	Lilidog	424
+Sedang naik daun 30 hari	24	nixos	NixOS	421
+Sedang naik daun 30 hari	190	lajtlinux	LajtLinux	412
+Sedang naik daun 30 hari	7	popos	Pop!_OS	386
+Sedang naik daun 30 hari	68	voyager	Voyager	379
+Sedang naik daun 30 hari	8	anduin	AnduinOS	316
+Sedang naik daun 30 hari	16	artix	Artix	303
+Sedang naik daun 30 hari	189	calam	Calam	301
+Sedang naik daun 30 hari	157	quarkos	Quarkos	278
+Sedang naik daun 30 hari	65	ph4ntxm	PH4NTXM	275
+Sedang naik daun 30 hari	12	arch	Arch	257
+Sedang naik daun 30 hari	312	wasd	WASD	250
+Sedang naik daun 30 hari	15	kaos	KaOS	240
+Sedang naik daun 30 hari	96	proxmox	Proxmox	229
+Sedang naik daun 30 hari	30	deepin	deepin	203
+Sedang naik daun 30 hari	111	clonezilla	Clonezilla	185
+Sedang naik daun 30 hari	139	tromjaro	TROMjaro	181
+Sedang naik daun 30 hari	99	matrixos	matrixOS	179
+Sedang naik daun 30 hari	279	linkat	Linkat	176
+Sedang naik daun 30 hari	130	simpleos	Simple	158
+Sedang naik daun 30 hari	156	proton	Proton	153
+Sedang naik daun 30 hari	124	commodore	Commodore	147
+Sedang naik daun 30 hari	95	kiro	Kiro	141
+Sedang naik daun 30 hari	266	veldmuis	Veldmuis	137
+Sedang naik daun 30 hari	247	volnos	VolnOS	125
+Sedang naik daun 30 hari	198	devario	Devario	121
+Sedang naik daun 30 hari	134	arctic	Arctic	116
+Sedang naik daun 30 hari	173	kumaos	kumaOS	113
+Sedang naik daun 30 hari	141	axos	AxOS	111
+Sedang naik daun 30 hari	142	nebula	Nebula	110
+Sedang naik daun 30 hari	208	quirinux	Quirinux	109
+Sedang naik daun 30 hari	182	milis	Milis	106
+Sedang naik daun 30 hari	314	mabox	Mabox	102
+Sedang naik daun 30 hari	178	wmlive	WM Live	98
+Sedang naik daun 30 hari	223	caelaris	Caelaris	96
+Sedang naik daun 30 hari	81	cutefish	Cutefish	96
+Sedang naik daun 30 hari	46	zimaos	ZimaOS	95
+Sedang naik daun 30 hari	80	omegalinux	OmegaLinux	92
+Sedang naik daun 30 hari	211	fuss	FUSS	87
+Sedang naik daun 30 hari	206	bros	Br OS	85
+Sedang naik daun 30 hari	101	mainstream	Mainstream	67
+Sedang naik daun 30 hari	19	slax	Slax	65
+Sedang naik daun 30 hari	36	backbox	BackBox	59
+Sedang naik daun 30 hari	90	maze	Maze	58
+Sedang naik daun 30 hari	125	talos	Talos	50
+Sedang naik daun 30 hari	202	univention	Univention	49
+Sedang naik daun 30 hari	563	lunar	Lunar	44
+Sedang naik daun 30 hari	35	freebsd	FreeBSD	41
+Sedang naik daun 30 hari	254	astra	Astra	39
+Sedang naik daun 30 hari	86	abora	Abora	34
+Sedang naik daun 30 hari	26	xxri	XXRI	33
 Sedang naik daun 30 hari	564	erasestation	Erase Station	32
-Sedang naik daun 30 hari	35	aerynos	aerynOS	30
-Sedang naik daun 30 hari	387	ututo	UTUTO	30
-Sedang naik daun 30 hari	59	avlinux	AV Linux	29
-Sedang naik daun 30 hari	41	capivaraos	CapivaraOS	29
-Sedang naik daun 30 hari	134	voidstation	VoidStation	29
-Sedang naik daun 30 hari	563	lunar	Lunar	28
-Sedang naik daun 30 hari	45	chromeos	ChromeOS	27
-Sedang naik daun 30 hari	98	nagisinnra	NagisinnraLinux	26
-Sedang naik daun 30 hari	28	openkylin	openKylin	25
-Sedang naik daun 30 hari	110	tinycore	Tiny Core	23
-Sedang naik daun 30 hari	210	bcalcos	BcalcOS	22
-Sedang naik daun 30 hari	307	trisquel	Trisquel	22
-Sedang naik daun 30 hari	465	volumio	Volumio	22
+Sedang naik daun 30 hari	379	ututo	UTUTO	31
+Sedang naik daun 30 hari	131	voidstation	VoidStation	31
+Sedang naik daun 30 hari	29	openkylin	openKylin	28
+Sedang naik daun 30 hari	159	veltos	VeltOS	28
+Sedang naik daun 30 hari	122	endless	Endless	27
+Sedang naik daun 30 hari	175	massos	MassOS	27
+Sedang naik daun 30 hari	34	void	Void	27
+Sedang naik daun 30 hari	295	fatdog	Fatdog64	25
+Sedang naik daun 30 hari	296	ferenos	Feren	25
+Sedang naik daun 30 hari	22	redhat	Red Hat	25
+Sedang naik daun 30 hari	169	zenwalk	Zenwalk	25
+Sedang naik daun 30 hari	210	bcalcos	BcalcOS	23
+Sedang naik daun 30 hari	180	butterbian	Butterbian	22
+Sedang naik daun 30 hari	562	kiss	KISS	22
 Sedang naik daun 30 hari	174	enderos	EnderOS	21
-Sedang naik daun 30 hari	178	midnightbsd	MidnightBSD	21
-Sedang naik daun 30 hari	32	rakuos	RakuOS	21
-Sedang naik daun 30 hari	123	batocera	Batocera	19
-Sedang naik daun 30 hari	112	maple	Maple	19
-Sedang naik daun 30 hari	175	massos	MassOS	19
-Sedang naik daun 30 hari	47	nebios	NebiOS	19
-Sedang naik daun 30 hari	136	flora	Flora	18
-Sedang naik daun 30 hari	227	relianoid	RELIANOID	18
-Sedang naik daun 30 hari	131	commodore	Commodore	17
-Sedang naik daun 30 hari	363	kanotix	KANOTIX	17
-Sedang naik daun 30 hari	22	redhat	Red Hat	17
-Sedang naik daun 30 hari	102	calamaroos	CalamaroOS	16
-Sedang naik daun 30 hari	65	easyos	EasyOS	16
-Sedang naik daun 30 hari	18	alma	AlmaLinux	15
-Sedang naik daun 30 hari	296	fatdog	Fatdog64	15
-Sedang naik daun 30 hari	225	guixsd	Guix System	15
-Sedang naik daun 30 hari	148	ruscalinux	RuscaLinux	15
-Sedang naik daun 30 hari	405	cbpp	Crunchbangplusplus	14
-Sedang naik daun 30 hari	240	kibaos	KibaOS	14
-Sedang naik daun 30 hari	77	ml4w	ML4W	14
-Sedang naik daun 30 hari	508	nethserver	NethServer	14
-Sedang naik daun 30 hari	367	netrunner	Netrunner	14
-Sedang naik daun 30 hari	278	calyxos	CalyxOS	13
-Sedang naik daun 30 hari	297	ferenos	Feren	13
-Sedang naik daun 30 hari	562	kiss	KISS	13
-Sedang naik daun 30 hari	506	linuxcnc	LinuxCNC	13
-Sedang naik daun 30 hari	221	pelandukos	PelandukOS	13
-Sedang naik daun 30 hari	118	reactos	ReactOS	13
-Sedang naik daun 30 hari	533	roshanos	RoshanOS	13
-Sedang naik daun 30 hari	316	caramos	CaramOS	12
-Sedang naik daun 30 hari	220	pearl	Pearl	12
-Sedang naik daun 12 bulan	54	voyager	Voyager	1084
-Sedang naik daun 12 bulan	16	omarchy	Omarchy	914
-Sedang naik daun 12 bulan	495	lajtlinux	LajtLinux	875
-Sedang naik daun 12 bulan	85	tromjaro	TROMjaro	733
-Sedang naik daun 12 bulan	89	lilidog	Lilidog	667
-Sedang naik daun 12 bulan	519	ph4ntxm	PH4NTXM	588
-Sedang naik daun 12 bulan	542	sloth	Sloth	588
-Sedang naik daun 12 bulan	2	mint	Mint	575
-Sedang naik daun 12 bulan	25	pearos	pearOS	492
-Sedang naik daun 12 bulan	64	peppermint	Peppermint	488
-Sedang naik daun 12 bulan	169	quarkos	Quarkos	437
-Sedang naik daun 12 bulan	20	nixos	NixOS	390
-Sedang naik daun 12 bulan	528	cutefish	Cutefish	387
-Sedang naik daun 12 bulan	460	proton	Proton	381
-Sedang naik daun 12 bulan	563	wasd	WASD	330
-Sedang naik daun 12 bulan	186	clonezilla	Clonezilla	276
-Sedang naik daun 12 bulan	42	chromeos	ChromeOS	243
-Sedang naik daun 12 bulan	536	matrixos	matrixOS	221
-Sedang naik daun 12 bulan	69	omegalinux	OmegaLinux	221
-Sedang naik daun 12 bulan	71	rakuos	RakuOS	221
-Sedang naik daun 12 bulan	562	linkat	Linkat	215
-Sedang naik daun 12 bulan	378	maze	Maze	214
-Sedang naik daun 12 bulan	65	deepin	deepin	194
-Sedang naik daun 12 bulan	116	kiro	Kiro	190
-Sedang naik daun 12 bulan	561	veldmuis	Veldmuis	158
-Sedang naik daun 12 bulan	158	proxmox	Proxmox	152
-Sedang naik daun 12 bulan	559	volnos	VolnOS	151
-Sedang naik daun 12 bulan	104	soplos	Soplos	148
-Sedang naik daun 12 bulan	162	refreshos	RefreshOS	145
-Sedang naik daun 12 bulan	80	talos	Talos	144
-Sedang naik daun 12 bulan	253	milis	Milis	142
-Sedang naik daun 12 bulan	13	pikaos	PikaOS	142
-Sedang naik daun 12 bulan	52	gnomeos	GNOME OS	139
-Sedang naik daun 12 bulan	541	simpleos	Simple	139
-Sedang naik daun 12 bulan	115	calamaroos	CalamaroOS	137
-Sedang naik daun 12 bulan	554	devario	Devario	136
-Sedang naik daun 12 bulan	108	q83	Linux Q83	134
-Sedang naik daun 12 bulan	497	nebula	Nebula	123
-Sedang naik daun 12 bulan	557	caelaris	Caelaris	122
-Sedang naik daun 12 bulan	552	kumaos	kumaOS	122
-Sedang naik daun 12 bulan	140	abora	Abora	114
-Sedang naik daun 12 bulan	47	hackeros	HackerOS	111
-Sedang naik daun 12 bulan	539	arctic	Arctic	110
-Sedang naik daun 12 bulan	207	mainstream	Mainstream	109
-Sedang naik daun 12 bulan	84	steamos	SteamOS	107
-Sedang naik daun 12 bulan	21	artix	Artix	101
-Sedang naik daun 12 bulan	263	lcos	LCOS	99
-Sedang naik daun 12 bulan	247	quirinux	Quirinux	91
-Sedang naik daun 12 bulan	281	astra	Astra	87
-Sedang naik daun 12 bulan	350	xxri	XXRI	83
-Sedang naik daun 12 bulan	234	backbox	BackBox	80
-Sedang naik daun 12 bulan	41	fydeos	FydeOS	79
-Sedang naik daun 12 bulan	22	void	Void	77
-Sedang naik daun 12 bulan	293	fuss	FUSS	76
-Sedang naik daun 12 bulan	102	openkylin	openKylin	72
-Sedang naik daun 12 bulan	255	slax	Slax	70
-Sedang naik daun 12 bulan	92	vendefoul	Vendefoul	69
-Sedang naik daun 12 bulan	51	winux	Winux	68
-Sedang naik daun 12 bulan	219	bros	Br OS	67
-Sedang naik daun 12 bulan	156	nekovoid	Neko-Void	65
-Sedang naik daun 12 bulan	100	agarimos	AgarimOS	64
-Sedang naik daun 12 bulan	501	ryoku	Ryoku	63
-Sedang naik daun 12 bulan	473	enigmarsos	EnigmarsOS	62
-Sedang naik daun 12 bulan	393	nagisinnra	NagisinnraLinux	61
-Sedang naik daun 12 bulan	172	butterbian	Butterbian	60
-Sedang naik daun 12 bulan	121	essora	Essora	60
-Sedang naik daun 12 bulan	222	superlite	Super Lite	60
-Sedang naik daun 12 bulan	352	capivaraos	CapivaraOS	58
-Sedang naik daun 12 bulan	210	hacktrack	<<Hack|Track	57
-Sedang naik daun 12 bulan	86	ideal	iDeal	57
-Sedang naik daun 12 bulan	261	nawaos	NawaOS	57
-Sedang naik daun 12 bulan	76	synex	Synex	54
-Sedang naik daun 12 bulan	105	prismlinux	PrismLinux	53
-Sedang naik daun 12 bulan	45	parrot	Parrot	51
-Sedang naik daun 12 bulan	75	besgnulinux	Besgnulinux	50
-Sedang naik daun 12 bulan	240	relianoid	RELIANOID	50
-Sedang naik daun 12 bulan	128	flora	Flora	49
-Sedang naik daun 12 bulan	113	ml4w	ML4W	49
-Sedang naik daun 12 bulan	312	calyxos	CalyxOS	48
-Sedang naik daun 12 bulan	123	berserkarch	Berserk Arch	47
-Sedang naik daun 12 bulan	331	equestria	Equestria	47
-Sedang naik daun 12 bulan	170	senpai	Senpai	47
-Sedang naik daun 12 bulan	181	maple	Maple	46
-Sedang naik daun 12 bulan	398	carotos	CarotOS	45
-Sedang naik daun 12 bulan	353	catos	CatOS	45
-Sedang naik daun 12 bulan	514	skorpion	Skorpion	44
-Sedang naik daun 12 bulan	153	afagos	AfagOS	43
-Sedang naik daun 12 bulan	295	zelixos	ZelixOS	43
-Sedang naik daun 12 bulan	251	ludora	Ludora	42
-Sedang naik daun 12 bulan	142	nura	Nura	42
-Sedang naik daun 12 bulan	193	pureos	PureOS	42
-Sedang naik daun 12 bulan	548	veltos	VeltOS	42
-Sedang naik daun 12 bulan	232	shadowfetch	Shadowfetch	41
-Sedang naik daun 12 bulan	418	b1ackos	B1ackOS	40
-Sedang naik daun 12 bulan	468	pulsar	Pulsar	40
-Sedang naik daun 12 bulan	133	stratos	StratOS	40
-Sedang naik daun 12 bulan	361	xpq4	XPQ4	40
-Sedang naik daun 12 bulan	516	ai2	AI-2	39
-Sedang naik daun 12 bulan	530	linuxtv	LinuxTV	39
-Sedang naik daun 12 bulan	524	slyos	SlyOS	39
+Sedang naik daun 30 hari	197	ideal	iDeal	21
+Sedang naik daun 30 hari	42	capivaraos	CapivaraOS	20
+Sedang naik daun 30 hari	366	netrunner	Netrunner	20
+Sedang naik daun 30 hari	205	truenas	TrueNAS	20
+Sedang naik daun 30 hari	194	valtux	Valtux	20
+Sedang naik daun 30 hari	154	stormos	StormOS	19
+Sedang naik daun 30 hari	41	alpine	Alpine	18
+Sedang naik daun 30 hari	100	archbang	ArchBANG	18
+Sedang naik daun 30 hari	393	archman	Archman	17
+Sedang naik daun 30 hari	58	avlinux	AV Linux	17
+Sedang naik daun 30 hari	57	fydeos	FydeOS	17
+Sedang naik daun 30 hari	320	redos	RED OS	17
+Sedang naik daun 30 hari	192	kdu	KDu	16
+Sedang naik daun 30 hari	76	ml4w	ML4W	16
+Sedang naik daun 30 hari	98	nagisinnra	NagisinnraLinux	16
+Sedang naik daun 30 hari	473	pld	PLD	16
+Sedang naik daun 30 hari	503	dekuve	DEKUVE	15
+Sedang naik daun 30 hari	215	archez	ArchEZ	14
+Sedang naik daun 30 hari	249	armbian	Armbian	14
+Sedang naik daun 30 hari	232	calculate	Calculate	14
+Sedang naik daun 30 hari	145	churros	ChurrOS	14
+Sedang naik daun 30 hari	304	glf	GLF	14
+Sedang naik daun 12 bulan	374	planetatecno	Planeta Tecno	2637
+Sedang naik daun 12 bulan	107	4mlinux	4MLinux	1259
+Sedang naik daun 12 bulan	15	omarchy	Omarchy	925
+Sedang naik daun 12 bulan	367	sweetpotatos	SweetPotatOs	872
+Sedang naik daun 12 bulan	247	modos	MODOS	622
+Sedang naik daun 12 bulan	13	arch	Arch	591
+Sedang naik daun 12 bulan	58	gentoo	Gentoo	576
+Sedang naik daun 12 bulan	21	artix	Artix	558
+Sedang naik daun 12 bulan	153	austrumi	AUSTRUMI	551
+Sedang naik daun 12 bulan	89	lilidog	Lilidog	545
+Sedang naik daun 12 bulan	25	pearos	pearOS	513
+Sedang naik daun 12 bulan	62	peppermint	Peppermint	429
+Sedang naik daun 12 bulan	538	sloth	Sloth	426
+Sedang naik daun 12 bulan	491	lajtlinux	LajtLinux	424
+Sedang naik daun 12 bulan	148	calam	Calam	414
+Sedang naik daun 12 bulan	159	raspios	RasPiOS	380
+Sedang naik daun 12 bulan	53	voyager	Voyager	352
+Sedang naik daun 12 bulan	85	tromjaro	TROMjaro	320
+Sedang naik daun 12 bulan	454	proton	Proton	302
+Sedang naik daun 12 bulan	166	quarkos	Quarkos	288
+Sedang naik daun 12 bulan	511	ph4ntxm	PH4NTXM	275
+Sedang naik daun 12 bulan	563	wasd	WASD	250
+Sedang naik daun 12 bulan	524	cutefish	Cutefish	237
+Sedang naik daun 12 bulan	42	chromeos	ChromeOS	207
+Sedang naik daun 12 bulan	2	mint	Mint	198
+Sedang naik daun 12 bulan	69	omegalinux	OmegaLinux	188
+Sedang naik daun 12 bulan	70	rakuos	RakuOS	187
+Sedang naik daun 12 bulan	186	clonezilla	Clonezilla	182
+Sedang naik daun 12 bulan	536	matrixos	matrixOS	179
+Sedang naik daun 12 bulan	65	deepin	deepin	178
+Sedang naik daun 12 bulan	560	linkat	Linkat	176
+Sedang naik daun 12 bulan	379	maze	Maze	165
+Sedang naik daun 12 bulan	103	soplos	Soplos	159
+Sedang naik daun 12 bulan	543	simpleos	Simple	158
+Sedang naik daun 12 bulan	161	refreshos	RefreshOS	155
+Sedang naik daun 12 bulan	497	nebula	Nebula	143
+Sedang naik daun 12 bulan	562	veldmuis	Veldmuis	137
+Sedang naik daun 12 bulan	248	milis	Milis	136
+Sedang naik daun 12 bulan	158	proxmox	Proxmox	134
+Sedang naik daun 12 bulan	140	abora	Abora	132
+Sedang naik daun 12 bulan	22	void	Void	125
+Sedang naik daun 12 bulan	559	volnos	VolnOS	125
+Sedang naik daun 12 bulan	82	commodore	Commodore	123
+Sedang naik daun 12 bulan	554	devario	Devario	121
+Sedang naik daun 12 bulan	541	arctic	Arctic	116
+Sedang naik daun 12 bulan	46	hackeros	HackerOS	115
+Sedang naik daun 12 bulan	108	q83	Linux Q83	115
+Sedang naik daun 12 bulan	472	enigmarsos	EnigmarsOS	114
+Sedang naik daun 12 bulan	552	kumaos	kumaOS	113
+Sedang naik daun 12 bulan	14	pikaos	PikaOS	112
+Sedang naik daun 12 bulan	207	mainstream	Mainstream	107
+Sedang naik daun 12 bulan	249	quirinux	Quirinux	107
+Sedang naik daun 12 bulan	115	calamaroos	CalamaroOS	104
+Sedang naik daun 12 bulan	84	steamos	SteamOS	104
+Sedang naik daun 12 bulan	52	gnomeos	GNOME OS	103
+Sedang naik daun 12 bulan	557	caelaris	Caelaris	96
+Sedang naik daun 12 bulan	299	wmlive	WM Live	94
+Sedang naik daun 12 bulan	112	mabox	Mabox	92
+Sedang naik daun 12 bulan	92	vendefoul	Vendefoul	88
+Sedang naik daun 12 bulan	291	fuss	FUSS	84
+Sedang naik daun 12 bulan	280	astra	Astra	82
+Sedang naik daun 12 bulan	41	fydeos	FydeOS	77
+Sedang naik daun 12 bulan	500	ryoku	Ryoku	76
+Sedang naik daun 12 bulan	263	lcos	LCOS	72
+Sedang naik daun 12 bulan	101	desert	DESERT	70
+Sedang naik daun 12 bulan	102	openkylin	openKylin	68
+Sedang naik daun 12 bulan	256	slax	Slax	66
+Sedang naik daun 12 bulan	349	xxri	XXRI	66
+Sedang naik daun 12 bulan	86	ideal	iDeal	64
+Sedang naik daun 12 bulan	157	nekovoid	Neko-Void	64
+Sedang naik daun 12 bulan	219	bros	Br OS	62
+Sedang naik daun 12 bulan	120	essora	Essora	62
+Sedang naik daun 12 bulan	239	relianoid	RELIANOID	61
+Sedang naik daun 12 bulan	171	univention	Univention	58
+Sedang naik daun 12 bulan	395	nagisinnra	NagisinnraLinux	54
+Sedang naik daun 12 bulan	172	butterbian	Butterbian	53
+Sedang naik daun 12 bulan	254	nawaos	NawaOS	53
+Sedang naik daun 12 bulan	127	flora	Flora	48
+Sedang naik daun 12 bulan	113	ml4w	ML4W	48
+Sedang naik daun 12 bulan	179	zenclora	Zenclora	48
+Sedang naik daun 12 bulan	222	superlite	Super Lite	47
+Sedang naik daun 12 bulan	170	senpai	Senpai	46
+Sedang naik daun 12 bulan	105	prismlinux	PrismLinux	45
+Sedang naik daun 12 bulan	546	lunar	Lunar	43
+Sedang naik daun 12 bulan	37	mageia	Mageia	43
+Sedang naik daun 12 bulan	45	parrot	Parrot	43
+Sedang naik daun 12 bulan	351	capivaraos	CapivaraOS	42
+Sedang naik daun 12 bulan	149	haos	HAOS	42
+Sedang naik daun 12 bulan	253	ludora	Ludora	41
+Sedang naik daun 12 bulan	228	redox	Redox	41
+Sedang naik daun 12 bulan	99	agarimos	AgarimOS	40
+Sedang naik daun 12 bulan	517	ai2	AI-2	40
+Sedang naik daun 12 bulan	123	berserkarch	Berserk Arch	40
+Sedang naik daun 12 bulan	75	synex	Synex	40
+Sedang naik daun 12 bulan	257	toaruos	ToaruOS	39
+Sedang naik daun 12 bulan	313	flinux	FLinux	38
+Sedang naik daun 12 bulan	182	maple	Maple	38
+Sedang naik daun 12 bulan	209	hacktrack	<<Hack|Track	37
+Sedang naik daun 12 bulan	532	lumaos	LumaOS	37
+Sedang naik daun 12 bulan	192	pureos	PureOS	37
