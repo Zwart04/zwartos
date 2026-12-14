@@ -5,7 +5,7 @@ Unduh ISO sistem operasi langsung ke flashdisk **Ventoy** lewat **WiFi**/LAN —
 Daftar OS ada di **[`zwartos-oslist.txt`](zwartos-oslist.txt)** dan ditarik otomatis oleh ISO ZWARTOS tiap online.
 
 <!-- STATUS:START -->
-**Diperiksa robot:** 2026-12-07 13:14 UTC — ✅ Aktif: **116** · ⚠️ Diragukan: **6** · ❌ Rusak: **2** · Total: **124**
+**Diperiksa robot:** 2026-12-14 19:01 UTC — ✅ Aktif: **116** · ⚠️ Diragukan: **6** · ❌ Rusak: **2** · Total: **124**
 <!-- STATUS:END -->
 
 ## Cara pakai
