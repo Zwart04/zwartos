@@ -5,7 +5,7 @@ Rating terbanyak	2	mx	MX Linux	8.13
 Rating terbanyak	3	opensuse	openSUSE	8.51
 Rating terbanyak	4	cachyos	CachyOS	8.19
 Rating terbanyak	5	debian	Debian	9.01
-Rating terbanyak	6	manjaro	Manjaro	8.27
+Rating terbanyak	6	manjaro	Manjaro	8.26
 Rating terbanyak	7	fedora	Fedora	8.37
 Rating terbanyak	8	endeavour	EndeavourOS	8.58
 Rating terbanyak	9	ubuntu	Ubuntu	7.8
@@ -31,7 +31,7 @@ Rating terbanyak	28	biglinux	BigLinux	9.06
 Rating terbanyak	29	mageia	Mageia	8.51
 Rating terbanyak	30	pclinuxos	PCLinuxOS	8.18
 Rating terbanyak	31	nixos	NixOS	8.98
-Rating terbanyak	32	sparky	SparkyLinux	8.26
+Rating terbanyak	32	sparky	SparkyLinux	8.27
 Rating terbanyak	33	arco	ArcoLinux	8.38
 Rating terbanyak	34	peppermint	Peppermint	7.57
 Rating terbanyak	35	gentoo	Gentoo	8.82
